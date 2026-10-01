@@ -14,7 +14,7 @@ Create directory and symbolically link provided files.
 commands
 ```
 
-''## Step 1: Quality Control (FastQC + MultiQC)''
+## Step 1: Quality Control (FastQC + MultiQC)
 
 ### Commands
 
