@@ -27,13 +27,32 @@ conda activate snps
 
 ```
 
-## Step 1: Quality Control (FastQC + MultiQC)
 
 
 
-## Step 2: Read Trimming and Filtering (fastp)
 
-WARNING: Because these reads are simulated, fastp fails to identify that they need poly-G tail trimming. Turn that on with a flag.
+## Step 3: Alignment (bwa-mem2 + samtools)
+
+### Commands
+Comments 
+
+```
+commands
+```
+
+
+### Results
+
+MultiQC report path and name: `_______`
+
+| Sample | % mapped | % properly paired | Mean depth |
+| --- | --- | --- | --- |
+| A | \- | \- | \- |
+| B | \- | \- | \- |
+| C | \- | \- | \- |
+| D | \- | \- | \- |
+
+## Step 4: Variant Calling (bWARNING: Because these reads are simulated, fastp fails to identify that they need poly-G tail trimming. Turn that on with a flag.
 
 ADVICE: Its easier to compare the reads pre and post trimming if you run multiqc on the results of fastqc of the trimmed files (and do not use the .json files from fastp).
 
@@ -91,6 +110,9 @@ MultiQC report path and name: `_______`
 | D | \- | \- | \- |
 
 ## Step 4: Variant Calling (bcftools mpileup + call)
+
+### Commands
+cftools mpileup + call)
 
 ### Commands
 
