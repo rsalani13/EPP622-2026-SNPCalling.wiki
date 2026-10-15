@@ -1,5 +1,5 @@
 ### Commands
-Comments 
+
 
 ```
 mkdir bwamem2_3
