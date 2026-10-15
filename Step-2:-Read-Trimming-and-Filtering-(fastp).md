@@ -12,7 +12,7 @@ cd ../
 mkdir fastp2_withWARNING
 cd fastp2_withWARNING
 
-#i did this just for the bash script to fight back about reading the files in here so im just gonna use the original read destination and move them
+#this didn't want to work so we're just gonna use the original file location and move the outputs
 #ln -s ../../rawdata/reads/*gz .
 
 nano fastp_bash.sh
@@ -42,7 +42,7 @@ done
 bash fastp_bash.sh
 ```
 
-Here's where i discovered this is all outputting my new files into the /rawdata/reads file… 
+This is all outputting my new files into the /rawdata/reads file… 
 So I moved them to the directory I actually want to be working in
 ```
 mv ../../rawdata/reads/*trimmed* .
