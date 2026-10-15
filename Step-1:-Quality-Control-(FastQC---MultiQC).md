@@ -53,7 +53,7 @@ MultiQC report path and name: `/lustre/isaac24/proj/UTK0505/rsalani/exam2/analys
 
 | Sample | Total reads | Total bases | Quality issues? |
 | --- | --- | --- | --- |
-| A (R1, R2) | 804650, 804650  | 120697500, 120697500  | none |
-| B (R1, R2)| 160930, 160930  | 24139500, 24139500 | low coverage |
-| C (R1, R2)| 804650 , 804650  | 120697500, 120697500 | polyG |
-| D (R1, R2)| 804650 , 804650  | 120697500, 120697500 | low quality |
+| A (R1, R2) | 1609300 | 241395000 | none |
+| B (R1, R2)| 321860 | 48279000 | low coverage |
+| C (R1, R2)| 1609300  | 241395000 | polyG |
+| D (R1, R2)| 1609300  | 241395000 | low quality |
