@@ -1,6 +1,6 @@
 ### Commands
 
-I am going to try a gentle filtering and more stingent filtering.
+We did both gentle filtering and more stingent filtering.
 
 Gentle: exclude variants with a QUAL less than 20 or less than 5 total read depth across all samples.
 
