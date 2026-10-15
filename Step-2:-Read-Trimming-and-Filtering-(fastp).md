@@ -82,7 +82,7 @@ MultiQC report path and name: `/lustre/isaac24/proj/UTK0505/rsalani/exam2/analys
 Reference genome size: ```12071326```
 
 | Sample | Reads before | Reads after | Mean length before | Mean length after | Coverage |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 | A | 1609300| 1609300 | 150.0 | 150.0 | 20x |
 | B | 321860| 321860 | 150.0 | 150.0 | 4x |
 | C | 1609300| 1577258 | 150.0 | 125.85 | 16.4x |
