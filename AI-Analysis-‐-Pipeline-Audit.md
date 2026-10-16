@@ -22,6 +22,7 @@ write me a  a complete short-read SNP calling pipeline for a haploid fungal geno
 > What is the value of learning about a computational genomics task before using AI for it — or is there none?
 
 ### AI Response:
+> for reference
 ```
 Absolutely. Below is a complete, practical short-read SNP-calling pipeline for a haploid fungal genome, starting with paired-end FASTQ files and ending with a filtered, analysis-ready VCF.
 I’ll use a standard workflow:
