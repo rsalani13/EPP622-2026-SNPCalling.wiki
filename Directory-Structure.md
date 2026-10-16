@@ -1,6 +1,6 @@
 This deserves its own page...
 
-# From `exam2` that holds all my analysis, here is the directory structure):
+From `exam2` that holds all my analysis, here is the directory structure):
 
 ```
 .
