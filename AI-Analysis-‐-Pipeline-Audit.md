@@ -1,4 +1,4 @@
-#Evaluation of the pipeline generated at the beginning of the learning module.
+# Evaluation of the pipeline generated at the beginning of the learning module.
 
 Model used: OpenAI - ChatGPT, free version
 
