@@ -34,6 +34,7 @@ bash eval_script.sh
 ```
 
 My results also need an evaluation for the raw data, which was not included. Here's that part!
+
 ```nano eval_for_raw.sh```
 ```
 # Evaluate raw SNP calls
