@@ -26,4 +26,4 @@ cd ../
 conda activate snps
 
 ```
-
+> Note: if you see ----------------------------, that is being used to show that the code within is part of a script, not command line
