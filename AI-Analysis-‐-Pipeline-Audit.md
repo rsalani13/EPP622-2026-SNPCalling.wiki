@@ -9,17 +9,33 @@ Exact prompt:
 write me a  a complete short-read SNP calling pipeline for a haploid fungal genome, starting from paired FASTQ and ending at a filtered VCF
 ```
 
+
 ### Evaluation
 
 > Three things it got right.
 
+The first thing the AI pipeline did right was create an organized directory structure before beginning. While I did this as I went through the steps of my pipeline, it may have been helpful for me to create directories beforehand to familiarize myself with my workspace. 
+Another thing AI got right was filtering by a variety of characteristics. It filtered for variant quality, read depth, mapping quality, allele balance, missingness, and MAF. While too stringent of filtering may lead to false negatives, gentle filtering for many trait will likely help it achieve accurate SNP calling. 
+The AI model also performed quality control at frequently throughout the pipeline. This is important to identify errors as they come up so they don't get lost in the pipeline. 
+
 > Three things you don't understand and would want to learn more about before using. Or do you understand all of it? If so be ready to answer questions about it.
+
+One thing that I don't understand in the AI pipeline is the inclusion of a section to account for ploidy. While I understand ploidy and realize that this may make it necessary for data to be handled differently, I do not know how this changes the code or what the exact issues would be if this was not accounted for.
+The AI pipeline also referenced allele balance. I do not know if this was included in our pipeline that we discussed in class and I do not understand how this would be used as a tool for filtering. 
+A third thing I didn't understand in the Ai pipeline was "Check transition/transversion ratio". I don't know what this is at all, but I would like to learn more about it. 
 
 > How specifically would you assess the results of this pipeline for accuracy?
 
+In order to assess the results of this pipeline for accuracy, I would look at each Multiqc report generated as it moves through the pipeline. The graphs and charts offer insight into the data that can be compared to the previous Multiqc report to confirm that that particular step seemed to function correctly. For the final results, I would look at the stats generated in the final VCF statistics report. I'd also add the step in our pipeline that the AI did not include: performing both gentle and stringent filtering. I think this is a helpful way to see how your data behaves; odd results are clear indicators of something being wrong with the code.
+
 > What did the labs teach you that turned out to matter for evaluating the AI-generated code?
 
+Before we completed module 2 labs in class, I tried to read the AI pipeline and got lost at the first step. The labs taught me the names of file types (like .fastq, .fasta, .bam, etc.) and tools (like BWA-MEM2, fastQC/MultiQC, SAM/SAM, etc.) that are commonly used for SNP calling. The AI pipeline used the same tools that we learned how to work with in class. I  also learned the steps necessary before the actual calling of SNPs. I have experience in extracting DNA for SNP calling and have worked with SNPs, but was never involved with any of the steps in between. Learning the steps for the bioinformatics side of this process was necessary for me to know enough to evaluate AI code. 
+
 > What is the value of learning about a computational genomics task before using AI for it — or is there none?
+
+It's very valuable to learn about a computational genomics task before using AI for it for many reasons. Being able to troubleshoot your own data is a vital part of being a researcher; this includes both issues caused by the AI and issues caused by working with imperfect, real-life data. AI models have been known to make mistakes and, as the person responsible for the data and the communication of it, those mistakes reflect on the bioinformatician. Presenting information means the presenter must be able to defend it, and relying _completely_ on AI to do the work for you will make it impossible to do so under scrutiny. 
+
 
 ### AI Response:
 > for reference
