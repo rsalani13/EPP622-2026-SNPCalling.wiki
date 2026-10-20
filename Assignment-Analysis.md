@@ -45,11 +45,11 @@ False negatives:
 | NC_001133.9 | 8027 |
 | NC_001134.8 | 131693 |
 <img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/b214edf0-3a51-4919-85ca-45e1ca02a5bd" />
-*NC_001133.9, 8027*
+**NC_001133.9, 8027**
 This marker is likely a false negative due to low coverage (read depth 3) and because all three reads matched the reference. This could be due to chance (the probability of the given reads not carrying the alternate allele).
 
 <img width="2000" height="500" alt="image" src="https://github.com/user-attachments/assets/13e16b71-969d-4986-ae2f-94cb435f4a68" />
-*NC_001134.8, 131693*
+**NC_001134.8, 131693**
 This marker is a false negative because it has no coverage (read depth 0). This issue would be solved with greater read depth. 
 
 
@@ -61,11 +61,11 @@ False positives:
 | NC_001140.6 | 557281 |
 
 <img width="2000" height="500" alt="image" src="https://github.com/user-attachments/assets/b63ca282-e9ee-46a0-aec0-d88b583491a0" />
-*NC_001136.10, 139214*
+**NC_001136.10, 139214**
 This marker is a false positive because 2/6 reads carry the alternate allele. This could be due to a sequencing error or a misalignment.
 
 
 <img width="2000" height="500" alt="image" src="https://github.com/user-attachments/assets/52fcb83d-10f1-42be-aa76-eb21e49b1c4f" />
-*NC_001140.6, 557281*
+**NC_001140.6, 557281**
 This marker is a false positive because 1/6 reads carries the alternate allele. This could be due to a sequencing error or a misalignment.
 
