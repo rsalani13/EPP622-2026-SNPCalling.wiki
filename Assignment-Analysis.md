@@ -44,7 +44,14 @@ False negatives:
 | -- | -- |
 | NC_001133.9 | 8027 |
 | NC_001134.8 | 131693 |
-<img width="2000" height="500" alt="image" src="https://github.com/user-attachments/assets/b214edf0-3a51-4919-85ca-45e1ca02a5bd" />
+<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/b214edf0-3a51-4919-85ca-45e1ca02a5bd" />
+*NC_001133.9, 8027*
+This marker is likely a false negative due to low coverage (read depth 3) and because all three reads matched the reference. 
+
+
+<img width="1504" height="592" alt="image" src="https://github.com/user-attachments/assets/13e16b71-969d-4986-ae2f-94cb435f4a68" />
+
+
 
 
 
