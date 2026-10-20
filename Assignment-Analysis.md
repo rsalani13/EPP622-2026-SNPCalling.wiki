@@ -44,7 +44,7 @@ False negatives:
 | -- | -- |
 | NC_001133.9 | 8027 |
 | NC_001134.8 | 131693 |
-<img width="1500" height="600" alt="image" src="https://github.com/user-attachments/assets/b214edf0-3a51-4919-85ca-45e1ca02a5bd" />
+<img width="1500" height="400" alt="image" src="https://github.com/user-attachments/assets/b214edf0-3a51-4919-85ca-45e1ca02a5bd" />
 
 
 
